@@ -1,0 +1,885 @@
+.logo-img {
+    width: 65px;
+    height: 105px;
+    object-fit: contain;
+}
+
+.btn-submit,
+.btn-cancel {
+    flex: 1;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.btn-submit {
+    background-color: #82bc8c;
+    color: #000;
+    transition: background 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #6da677;
+}
+
+.btn-close {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #e4e6eb;
+    color: #000;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.btn-close:hover {
+    background: #d8dadf;
+}
+
+.btn-cancel {
+    background-color: #e4e6eb;
+    color: #000;
+    transition: background 0.2s ease;
+    display: flex;
+    padding: 8px 14px;
+    background: #f0f2f5;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-left: 0;
+    margin-top: 0;
+    text-align: center;
+}
+
+.btn-cancel:hover {
+    background: #d8dadf;
+}
+
+
+.btn-close:visited,
+.btn-cancel:visited {
+    color: #000;
+}
+
+.btn-close:active,
+.btn-cancel:active {
+    color: #000;
+}
+
+
+.switch-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #444;
+}
+
+.switch-text a {
+    color: #000;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.welcome-section h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 20px 0 8px;
+}
+
+.welcome-section p {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.icon-box {
+    padding: 12px;
+    border: 3px solid #000;
+    border-radius: 12px;
+}
+
+@media(max-width: 600px) {
+    .main-container {
+        margin-top: 80px;
+        max-width: 10px;
+        margin: 120px auto 40px;
+        padding: 0 15px;
+    }
+    .profile-body-horizontal {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-left {
+        align-items: center;
+        max-width: 300px;
+    }
+
+    .profile-right {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .profile-right form {
+        margin: 0;
+    }
+}
+
+@media(min-width: 1025px) {
+    .main-container {
+        max-width: 1000px;
+        margin-top: 80px;
+    }
+
+}
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    padding-top: 65px;
+}
+
+/* --- Navbar Styling --- */
+.main-navbar {
+    background-color: #82bc8c;
+    height: 65px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+/* --- Container for all pages --- */
+.main-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px;
+
+}
+
+.nav-content {
+    width: 95%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    font-weight: 900;
+    font-size: 26px;
+    letter-spacing: 1px;
+    -webkit-text-stroke: 1px black;
+    color: #2da44e;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.nav-item.active {
+    background: rgba(255,255,255,0.6);
+    border: 1px solid #000;
+}
+
+/* --- Feed & Profile Card Styling --- */
+.post-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+.post-card,
+.profile-card,
+.notification-card {
+    width: 100%;
+    border-radius: 10px;
+    background: #fff;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+/* --- Post Header (Avatar, Name, Timestamp) & Post Content --- */
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.avatar { 
+    width: 45px; 
+    height: 45px; 
+    border-radius: 50%; 
+    object-fit: cover; }
+.avatar-sm { width: 35px; height: 35px; border-radius: 50%; object-fit: cover; }
+
+.post-info strong { display: block; font-size: 15px; }
+.post-info span { font-size: 12px; color: #65676b; }
+
+.post-content p {
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.post-image {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* --- Post Footer (Like, Comment, Share) --- */
+.post-footer {
+    display: flex;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin-top: 15px;
+    padding: 5px 0;
+}
+
+.footer-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 10px;
+    font-weight: 600;
+    color: #65676b;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.footer-btn:hover { background-color: #f2f2f2; border-radius: 5px; }
+
+/* --- Comment Section Styling --- */
+.comment-section {
+    padding-top: 15px;
+}
+
+.comment {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.comment a {
+    text-decoration: none;
+    color: inherit; /* keeps normal text color */
+}
+
+.comment a:visited {
+    color: inherit;
+}
+
+.comment a:active {
+    color: inherit;
+}
+
+.comment a:hover {
+    text-decoration: underline;
+}
+
+.comment-bubble {
+    background-color: #f0f2f5;
+    padding: 8px 15px;
+    border-radius: 18px;
+    max-width: 85%;
+}
+
+.comment-bubble strong { 
+    font-size: 13px; 
+    display: block; }
+
+.comment-bubble p { 
+    font-size: 14px; 
+    margin: 0
+}
+
+.comment-bubble span {
+    font-size: 12px;
+    color: #65676b;
+    margin-top: 4px;
+    display: block;
+}
+
+.comment-input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.comment-input-wrapper {
+    flex: 1;
+    background: #f0f2f5;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding-right: 10px;
+}
+
+.comment-input-wrapper input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.send-btn {
+    background: none;
+    border: none;
+    color: #1c1e21;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* --- Create Post Modal & Post Creation Section --- */
+.post-input-row { display: flex; gap: 12px; }
+textarea {
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px;
+    resize: none;
+    height: 80px;
+    font-size: 15px;
+    outline: none;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.btn{
+    background: #eee;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+}
+
+.btn:hover { 
+    background: #d8dadf; 
+}
+
+.btn-photo {
+    background: #f0f2f5;
+    border: none;
+    padding: 8px 15px;
+    margin-left: 55px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-post {
+    background: #82bc8c;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-post:hover { background: #6da677; }
+
+/* --- Global Styles --- */
+.notification-bar {
+    position: fixed;
+    top: 65px; 
+    left: 0;
+    width: 100%;
+    background-color: #f8d775; 
+    color: #000;
+    padding: 12px 20px;
+    text-align: center;
+    font-weight: 600;
+    z-index: 999;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.notification-bar.hidden {
+    transform: translateY(-100%);
+    opacity: 0;
+}
+
+/* --- Profile Card Styling --- */
+.navbar {
+    background-color: #82bc8c;
+    height: 65px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 24px;
+    letter-spacing: 1px;
+    -webkit-text-stroke: 1px black;
+    color: #2da44e;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 900px;
+    margin: 120px auto 40px;
+    padding: 0 15px;
+}
+
+/* Feed & Profile Card Styling */
+.feed {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Profile card styling */
+.profile-container {
+    max-width: 900px;
+    margin: 120px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.profile-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-top: -60px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.profile-card, .post-card {
+    width: 100%;
+}
+.profile-cover {
+    height: 120px;
+    background: #82bc8c;
+    border-radius: 12px 12px 0 0;
+}
+
+.profile-buttons {
+    margin-top: 10px;
+}
+
+.profile-buttons button {
+    margin-top: 5px;
+}
+
+.profile-body-horizontal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile-left {
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.profile-left h2 {
+    margin-top: px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+
+.profile-bio {
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+    word-wrap: break-word;
+}
+
+.avatar-lg {
+    width: 100px;
+    height: 100px;
+    margin-top: -50px;
+    border-radius: 50%;
+    border: 4px solid white;
+    background: white;
+}
+
+
+/* Profile info section (name, bio, buttons) */
+
+.profile-bio {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0 5px;
+    margin-top: 10px;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-info h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.profile-info button {
+    background: #82bc8c;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+/* Edit Profile & Friends List buttons */
+.edit-btn,
+.friends-btn {
+    background: #e4e6eb;
+    color: #000;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.edit-btn:hover,
+.friends-btn:hover {
+    background: #d8dadf;
+}
+
+.profile-info button:hover {
+    background: #6da677;
+}
+.profile-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.profile-actions button {
+    background: #82bc8c;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 5px;
+}
+
+
+.profile-actions button:hover {
+    background: #6da677;
+}
+
+/* --- Modal Styling --- */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    width: 420px;
+    max-width: 90%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    font-family: 'Inter', sans-serif;
+}
+
+.modal-content h2 {
+    margin-bottom: 18px;
+    font-size: 20px;
+    color: #000000;
+    font-weight: 700;
+}
+
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
+    font-family: inherit;
+    outline: none;
+}
+
+.modal-content textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.modal-content input[type="file"] {
+    padding: 6px;
+    font-size: 13px;
+}
+
+/* Modal action buttons */
+.modal-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 12px !important;
+    margin-top: 15px !important;
+    width: 100% !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+}
+
+.btn-submit,
+.btn-cancel {
+    flex: 1 1 0 !important;
+    padding: 10px 0 !important;
+    height: 42px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    text-align: center !important;
+    border: none !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    font-family: inherit !important;
+    margin: 0 !important;
+}
+
+.btn-submit {
+    background-color: #82bc8c !important;
+    color: #000000 !important;
+    transition: background 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #6da677 !important;
+}
+
+.btn-cancel {
+    background-color: #e4e6eb !important;
+    color: #000000 !important;
+    transition: background 0.2s ease;
+}
+
+.btn-cancel:hover {
+    background-color: #d8dadf !important;
+}
+
+/*friend list styling */
+.friend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.friend-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.btn-close {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    background-color: #e4e6eb;
+    color: #000;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: background 0.2s ease;
+}
+
+.btn-close:hover {
+    background-color: #d8dadf;
+}
+
+.friend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+}
+
+.friend-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.friends-btn {
+    background: #ccc;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.friends-btn:hover {
+    background: #bbb;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 15px 5px;
+}
+
+/* --- Notification Card Styling --- */
+.notif-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.notif-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Notification item styling */
+.notif-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    transition: background 0.2s;
+}
+
+.notif-item:hover {
+    background: #f5f5f5;
+}
+
+.notif-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.notif-content p {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.notif-content span {
+    font-size: 12px;
+    color: #65676b;
+}
+
+.notif-item:not(:last-child) {
+    border-bottom: 1px solid #eee;
+}
+
+/* Remove blue color and underline from notification links */
+.notif-item a,
+.notif-item a:link,
+.notif-item a:visited,
+.notif-item a:hover,
+.notif-item a:active {
+    color: #000000 !important; /* Black text */
+    text-decoration: none !important; /* Remove underline */
+}
